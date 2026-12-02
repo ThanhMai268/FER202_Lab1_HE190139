@@ -1,38 +1,161 @@
-.App {
-  text-align: center;
+* {
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.profile-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #f0f4ff 0%, #f8fafc 100%);
+    color: #1e293b;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.profile-wrapper {
+    width: 100%;
+    max-width: 560px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.profile-header-card {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 24px;
+    align-items: center;
+    padding: 28px;
+    border-bottom: 1px solid #e2e8f0;
 }
 
-.App-link {
-  color: #61dafb;
+.profile-avatar-col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.avatar-frame {
+    position: relative;
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.25);
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #ffffff;
+    display: block;
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #22c55e;
+    border: 2.5px solid #ffffff;
+}
+
+.student-name {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+.student-subtitle {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.student-id {
+    margin: 2px 0 0;
+    font-size: 0.92rem;
+
+}
+
+.profile-information-card {
+    padding: 10px 28px 10px;
+}
+
+.profile-hobbies-card {
+    padding: 0 28px 20px;
+}
+
+.profile-hobbies-card button,
+.friend-btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #3b82f6;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.profile-hobbies-card button:hover,
+.friend-btn:hover {
+    background: #2563eb;
+}
+
+.profile-hobbies-card button:active,
+.friend-btn:active {
+    transform: scale(0.98);
+}
+
+.friend-btn.following {
+    background: #f1f5f9;
+    color: #334155;
+    border-color: #cbd5e1;
+}
+
+.friend-btn.following:hover {
+    background: #e2e8f0;
+}
+
+.profile-friends-card {
+    padding: 0 28px 24px;
+}
+
+.profile-friends-card h3 {
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+
+.friend-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0;
+    font-size: 0.95rem;
+    color: #1e293b;
+}
+
+@media (max-width: 480px) {
+    .profile-header-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 16px;
+        padding: 24px 20px;
+    }
+
+    .profile-information-card {
+        padding: 18px 20px 22px;
+        text-align: center;
+    }
 }
